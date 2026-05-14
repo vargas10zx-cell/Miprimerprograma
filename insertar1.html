@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alta de Personas</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body style="background: linear-gradient(135deg, #d7e1ec, #ffffff);">
+
+<div class="container py-5">
+  <div class="card shadow-lg mx-auto" style="max-width: 600px;">
+    <div class="card-body">
+      <h2 class="card-title text-center mb-4">📋 Alta de Personas</h2>
+
+      <form action="insertar1.php" method="post">
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre:</label>
+          <input type="text" class="form-control" id="nombre" name="nombre" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="direccion" class="form-label">Dirección:</label>
+          <input type="text" class="form-control" id="direccion" name="direccion" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="telefono" class="form-label">Teléfono:</label>
+          <input type="text" class="form-control" id="telefono" name="telefono" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="correo" class="form-label">Correo:</label>
+          <input type="email" class="form-control" id="correo" name="correo" required>
+        </div>
+
+        <div class="text-center">
+          <button type="submit" class="btn btn-success w-50">Registrar Persona</button>
+        </div>
+      </form>
+
+      <div class="text-center mt-4">
+        <a href="menu.php" class="btn btn-primary">⬅️ Volver al menú</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
